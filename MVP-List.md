@@ -1,5 +1,10 @@
-## Hikes can be added, deleted, or edited in the database by users
+## Hikes
+- can be added, deleted, or edited
 
-## Users can add trips they have taken with various stops to hike along the way
+## Road trips
+- can be added, deleted, or edited by the user
+- will show the route they took as well as the hikes that the route managed to hit.
 
-## Hikes will be displayed as points of interest on a map and will be suggested based on proximity to a users proposed route.
+## Map
+- hikes will be displayed as points of interest on a map
+- hikes will be suggested to the user based on proximity to the route.
