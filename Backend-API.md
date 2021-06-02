@@ -1,0 +1,19 @@
+- `api/hikes`
+  - `GET` all hikes.
+  - `POST` a new hike to the database.
+- `api/hikes/:id`
+  - `GET` a hike by its id.
+  - `PUT` edit a hike's information if the user is the creator of the hike.
+  - `DELETE` a hike from the database if the user is the creator.
+- `api/routes`
+  - `GET` all routes.
+  - `POST` a new route to the database.
+- `api/routes/:id
+  - `GET` a route by its id.
+  - `PUT` edit a route's information if the user is the creator of the route.
+  - `DELETE` a route from the database if the user is the creator.
+- `api/users`
+  - `POST` a new user to the database
+- `api/users/:id`
+  - `GET` information on a user by their id
+  - `PUT` edit a user's information in the database
