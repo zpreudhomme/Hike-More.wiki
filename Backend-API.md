@@ -8,7 +8,7 @@
 - `api/routes`
   - `GET` all routes.
   - `POST` a new route to the database.
-- `api/routes/:id
+- `api/routes/:id`
   - `GET` a route by its id.
   - `PUT` edit a route's information if the user is the creator of the route.
   - `DELETE` a route from the database if the user is the creator.
