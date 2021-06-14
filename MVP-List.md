@@ -1,10 +1,13 @@
 ## Hikes
 - can be added, deleted, or edited
 
-## Road trips
-- can be added, deleted, or edited by the user
-- will show the route they took as well as the hikes that the route managed to hit.
+## Favorites
+- Users can favorite hikes in the database to save their favorites or remove them from their favorites
+- There will be a page showing all of the user's favorited hikes
+- Hikes will display a number of likes based on how many people have favorited it
 
 ## Map
 - hikes will be displayed as points of interest on a map
-- hikes will be suggested to the user based on proximity to the route.
+
+## Search (Stretch)
+- Users will be able to search for hikes by their name on the search bar on the home page.
